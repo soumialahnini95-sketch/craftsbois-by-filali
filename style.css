@@ -99,3 +99,7 @@ a:hover .wood-link-rule,button:hover .wood-link-rule{width:20px}
 :focus-visible{outline:2px solid #a17447;outline-offset:4px}
 @media(max-width:700px){.atelier-film,.detail-layout{grid-template-columns:minmax(0,1fr)}.atelier-film{padding-block:45px}.film-editorial h2{font-size:42px}.film-editorial p:not(.micro-label){font-size:14px}.detail-zoom{height:min(46vh,350px)}.product-dialog{padding:48px 18px 20px}.product-detail-link{font-size:13px}.product-info>p{font-size:13px}.detail-copy h2{font-size:30px}}
 @media(prefers-reduced-motion:reduce){.detail-zoom img,.hero-media .hero-slide{transition:none}}
+
+/* Film intégré : lecture décorative sans interface native, notamment sur iOS. */
+.film-player{pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;object-fit:contain;display:block;}
+.film-player::-webkit-media-controls,.film-player::-webkit-media-controls-enclosure,.film-player::-webkit-media-controls-panel,.film-player::-webkit-media-controls-overlay-play-button,.film-player::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none;}
